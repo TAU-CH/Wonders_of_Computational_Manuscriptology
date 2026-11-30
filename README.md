@@ -36,8 +36,7 @@ Everything unconfirmed is marked in the page with a `To be announced` chip and a
 - Abstract deadline, notification date, full paper deadline
 - The submission / general enquiry email address
 - Organising committee and program committee members (`committee.html`)
-- Final program: speakers, session titles, confirmed times
-- Registration fee, poster dimensions, remote-participation policy
+- Poster dimensions, remote-participation policy
 
 ## Design notes
 

@@ -276,6 +276,8 @@ p:last-child { margin-bottom: 0; }
 .hero h1 .accent { color: var(--indigo); font-style: italic; }
 .hero-sub { font-size: clamp(1.05rem, 1.7vw, 1.25rem); color: var(--ink-2); max-width: 60ch; margin-bottom: 2rem; line-height: 1.65; }
 .hero .btn-row { margin-bottom: 2.2rem; }
+.hero .btn-row:has(+ .hero-note) { margin-bottom: .9rem; }
+.hero-note { font-size: .92rem; color: var(--ink-2); margin: 0 0 2.2rem; }
 
 .hero-tags { display: flex; flex-wrap: wrap; gap: 8px; }
 .tag {
@@ -480,6 +482,25 @@ p:last-child { margin-bottom: 0; }
 }
 .pill--gold { background: var(--gold-tint); color: color-mix(in srgb, var(--gold) 80%, var(--ink)); }
 .pill--sage { background: var(--sage-tint); color: var(--sage); }
+
+/* Speaker + lecture title (keynotes), and lists of talks/demos within a slot */
+.slot-speaker { font-size: .95rem; font-weight: 500; color: var(--ink); margin: .35em 0 .1em; }
+.slot-lecture { font-family: var(--display); font-size: 1.12rem; line-height: 1.4; color: var(--ink-2); margin: 0; }
+.talks { list-style: none; padding: 0; margin: .7em 0 0; display: grid; gap: 14px; }
+.talks li { padding-left: 14px; border-left: 2px solid var(--rule); }
+.talk-author { display: block; font-size: .9rem; font-weight: 500; color: var(--ink); }
+.talk-title { display: block; font-family: var(--display); font-size: 1.08rem; line-height: 1.4; color: var(--ink-2); }
+.talk-desc { display: block; font-size: .86rem; color: var(--ink-3); margin-top: .2em; }
+.schedule-note { margin: 22px 0 0; font-size: .92rem; color: var(--ink-2); }
+
+/* Poster session list */
+.posters { list-style: none; padding: 0; margin: 0; columns: 2 440px; column-gap: 48px; }
+.posters li {
+  display: flex; gap: 14px; align-items: baseline; break-inside: avoid;
+  padding: 14px 0; border-top: 1px solid var(--rule-soft);
+}
+.poster-no { flex: none; width: 2.2em; font-family: var(--mono); font-size: .8rem; color: var(--ink-3); text-align: right; }
+.poster-body { min-width: 0; }
 
 /* ---------- People ---------- */
 .person {
